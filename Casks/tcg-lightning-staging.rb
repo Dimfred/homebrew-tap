@@ -1,6 +1,6 @@
 cask "tcg-lightning-staging" do
-  version "0.1.38-rc.20"
-  sha256 "ba6c819059e65d428c57e98f877aecadb0c12f103ccb11137d37229182b1da7c"
+  version "0.1.38-rc.21"
+  sha256 "81ddfa9a9a85501cc8fb2fad0b9b4d145f569a0dbdd1dfa3cc3efcfb5bdbdf27"
 
   url "https://github.com/Dimfred/tcg-lightning/releases/download/v#{version}/macos-tcg-lightning-staging_#{version}_aarch64.dmg"
   name "TCG Lightning (Staging)"
