@@ -1,6 +1,6 @@
 cask "tcg-lightning" do
-  version "0.1.37"
-  sha256 "b7c9d64c81d2b5234a3c8cdebd77e130d2323178a6e1b762193b96b6c31d95a6"
+  version "0.1.38"
+  sha256 "5e864a1a423e75a9056d3245cc172a4409c2c7c2aea79d5866836e38c4ee38c0"
 
   url "https://github.com/Dimfred/tcg-lightning/releases/download/v#{version}/macos-tcg-lightning_#{version}_aarch64.dmg"
   name "TCG Lightning"
@@ -11,12 +11,6 @@ cask "tcg-lightning" do
   depends_on arch: :arm64
 
   app "tcg-lightning.app"
-
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/tcg-lightning.app"],
-                   sudo: false
-  end
 
   zap trash: [
     "~/Library/Application Support/com.tcglightning.desktop",
